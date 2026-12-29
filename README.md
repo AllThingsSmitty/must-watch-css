@@ -17,7 +17,7 @@ This is a collection of well-received talks about CSS covering topics such as CS
 
 ### 2025
 
-1. [**CSS Tried to Come for My Job**](https://www.youtube.com/watch?v=rPXSDuGev8g): Cyd Stumpel, CSS Day 2025, `44:39`
+1. [**CSS Tried to Come for My Job**](https://www.youtube.com/watch?v=rPXSDuGev8g): Cyd Stumpel, CSS Day 2025 `44:39`
 1. [**25 New & Rad Feature of CSS**](https://www.youtube.com/watch?v=QW6GECIzvsw): Adam Argyle, CascadiaJS `30:03`
 
 ### 2024
